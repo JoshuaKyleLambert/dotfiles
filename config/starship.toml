@@ -1,0 +1,23 @@
+format = """
+$container\
+$directory\
+$git_branch\
+$git_status\
+$rust\
+$python\
+$nodejs\
+$cmd_duration\
+$line_break\
+$character"""
+
+[container]
+format = '[$symbol \[$name\]]($style) '
+style = "bold dimmed yellow"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
